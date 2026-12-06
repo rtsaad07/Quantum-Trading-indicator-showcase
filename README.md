@@ -5,6 +5,13 @@
 
 ---
 
+### 📊 Biggest Prediction of 2026 Crash
+
+<p align="center">
+  <img src="./BTC 2026 Crash Prediction.png" width="100%" alt="Trading Script Execution Preview" />
+</p>
+
+
 ### 📊 Live Execution Preview Before
 
 <p align="center">
